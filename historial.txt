@@ -1,0 +1,5 @@
+Tue Feb 10 16:46:59 CST 2026 - El usuario agrego una pelicula al catalogo
+Tue Feb 10 16:47:07 CST 2026 - El usuario agrego una pelicula al catalogo
+Tue Feb 10 16:47:13 CST 2026 - El usuario agrego una pelicula al catalogo
+Tue Feb 10 16:47:51 CST 2026 - Se eliminó la película: perro.
+Tue Feb 10 16:47:51 CST 2026 - El usuario posiblemente elimino una pelicula
